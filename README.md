@@ -1,5 +1,5 @@
 # Pygame Tower Defence (Top-Down)
-
+https://edu-assessment.hh.ru/join/university/student?token=019e4f4b-2ac4-7782-9cb9-da563cdcd289
 Стартовый прототип 2D tower defence на Pygame с видом сверху.
 
 ## Что уже есть
